@@ -1,59 +1,71 @@
-# HackathonForm
+# 🚀 Hackathon App - Angular 20
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+Aplicación desarrollada como parte del proceso de evaluación técnica.
 
-## Development server
+## 📌 Descripción
 
-To start a local development server, run:
+Formulario de postulación que permite:
+
+- Registro de datos personales
+- Validaciones con Angular Reactive Forms
+- Selección de fecha mediante Angular Material Datepicker
+- Consumo de API pública de GitHub
+- Selección de hasta 2 repositorios públicos
+- Envío automático de postulación vía cliente de correo
+
+## 🛠 Tecnologías utilizadas
+
+- Angular 20
+- Angular Material
+- TypeScript
+- Reactive Forms
+- GitHub REST API
+- CSS Grid
+
+## ⚙️ Instalación
+
+1. Clonar el repositorio:
 
 ```bash
+git clone https://github.com/TU_USUARIO/hackathon-app-angular.git
+
+2.- instalñar dependencias
+
+npm install
+
+3.- Ejecutar proyecto
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4 Abrir en navegador:
 
-## Code scaffolding
+http://localhost:4200
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
-```bash
-ng generate component component-name
-```
+ Validaciones implementadas
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Campos obligatorios
 
-```bash
-ng generate --help
-```
+Celular de 8 dígitos numéricos
 
-## Building
+Fecha de nacimiento válida
 
-To build the project run:
+Máximo 2 repositorios seleccionables
 
-```bash
-ng build
-```
+Manejo de errores en consumo de GitHub API
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+ Accesibilidad
 
-## Running unit tests
+Navegación con teclado
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Uso de fieldset y legend
 
-```bash
-ng test
-```
+aria-live para errores dinámicos
 
-## Running end-to-end tests
+Angular Material con soporte ARIA
 
-For end-to-end (e2e) testing, run:
+ Envío de Postulación
 
-```bash
-ng e2e
-```
+El envío se realiza mediante protocolo mailto: o apertura directa de Gmail Web.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Nota: Si el cliente de correo no está configurado, puede requerir configuración en el navegador.
