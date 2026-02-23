@@ -1,0 +1,58 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.full {
+  grid-column: span 3;
+}
+
+button {
+  margin-top: 30px;
+}
+
+.github-row {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.github-field {
+  flex: 1;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.repo-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.comp-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
